@@ -214,11 +214,11 @@ Try entering these values in the REPL:
 
 <!-- roc-tutorial: {"id":"number-literals","mode":"fragment"} -->
 ```roc
-1_000_000.U64 # 1000000
-0xFE.U8 # 254
-0b0001_1010.U16 # 26
-0o761.U16 # 497
-'🤘'.U64 # 129304
+1_000_000 # 1000000.0
+0xFE # 254.0
+0b0001_1010 # 26.0
+0o761 # 497.0
+'🤘' # 129304.0
 ```
 
 > Note: Underscores in integer literals are ignored, so they can be used to make the integer easier to read.
